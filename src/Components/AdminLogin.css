@@ -1,0 +1,219 @@
+/* AdminLogin Component Styles */
+
+.admin-login-container {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header Styles */
+.admin-header {
+  background-color: #c8c8c8;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #aaa;
+}
+
+.admin-header .logo-placeholder {
+  margin-right: 2rem;
+}
+
+.admin-header .logo-box {
+  width: 60px;
+  height: 40px;
+  background-color: #fff;
+  border: 2px solid #555;
+  position: relative;
+}
+
+.admin-header .logo-box::before,
+.admin-header .logo-box::after {
+  content: '';
+  position: absolute;
+  background-color: #555;
+  height: 2px;
+}
+
+.admin-header .logo-box::before {
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.admin-header .logo-box::after {
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%) rotate(-45deg);
+}
+
+.admin-header .back-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+}
+
+.admin-header .back-btn:hover {
+  background-color: #c82333;
+}
+
+/* Main Content */
+.admin-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.admin-form-wrapper {
+  background-color: white;
+  padding: 3rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 25px rgba(220, 53, 69, 0.15);
+  border: 2px solid #ffeaa7;
+  width: 100%;
+  max-width: 400px;
+}
+
+.admin-title {
+  font-size: 2rem;
+  color: #dc3545;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: bold;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.admin-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.admin-form .form-label {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.admin-form .form-input {
+  padding: 0.75rem 1rem;
+  border: 2px solid #dee2e6;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.admin-form .form-input:focus {
+  outline: none;
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.admin-form .form-input::placeholder {
+  color: #6c757d;
+}
+
+.admin-submit-btn {
+  padding: 1rem;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 1rem;
+}
+
+.admin-submit-btn:hover {
+  background-color: #c82333;
+}
+
+.admin-options {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.admin-options .forgot-password {
+  color: #dc3545;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.admin-options .forgot-password:hover {
+  color: #c82333;
+  text-decoration: underline;
+}
+
+/* Footer */
+.admin-footer {
+  background-color: #c8c8c8;
+  padding: 1rem 2rem;
+  text-align: left;
+  border-top: 1px solid #aaa;
+  color: #333;
+}
+
+.admin-footer p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .admin-form-wrapper {
+    padding: 2rem;
+    margin: 1rem;
+  }
+
+  .admin-title {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-main {
+    padding: 1rem;
+  }
+
+  .admin-form-wrapper {
+    padding: 1.5rem;
+  }
+
+  .admin-title {
+    font-size: 1.5rem;
+  }
+
+  .admin-form .form-input {
+    padding: 0.6rem 0.8rem;
+  }
+}

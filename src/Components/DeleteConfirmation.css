@@ -1,0 +1,99 @@
+.delete-confirmation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.delete-confirmation-container {
+  background-color: white;
+  border-radius: 10px;
+  padding: 30px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.delete-confirmation-container h2 {
+  color: #e74c3c;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.confirmation-message {
+  margin-bottom: 30px;
+}
+
+.confirmation-message p {
+  font-size: 1.1em;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.meal-name {
+  color: #e74c3c;
+  font-size: 1.2em;
+  margin-top: 10px;
+}
+
+.confirmation-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.confirm-btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  min-width: 80px;
+}
+
+.yes-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.yes-btn:hover {
+  background-color: #c0392b;
+}
+
+.cancel-btn {
+  background-color: #95a5a6;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #7f8c8d;
+}
+
+.confirm-btn:active {
+  transform: translateY(1px);
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .delete-confirmation-container {
+    padding: 20px;
+  }
+  
+  .confirmation-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .confirm-btn {
+    width: 100%;
+  }
+}
